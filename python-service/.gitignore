@@ -1,0 +1,70 @@
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.env.*
+venv/
+.venv/
+ENV/
+pip-wheel-metadata/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Secrets / Credentials
+# =========================
+*.pem
+*.key
+*.crt
+*.cert
+credentials.json
+service_account.json
+secrets.json
+
+# =========================
+# Make / Automation exports
+# =========================
+make-export.json
+make-scenario-export.json
+
+# =========================
+# ngrok
+# =========================
+.ngrok/
+ngrok.yml
+ngrok.log
+
+# =========================
+# Temporary / Runtime files
+# =========================
+tmp/
+temp/
+.cache/
+
+# =========================
+# PDFs / generated assets
+# =========================
+*.pdf
+*.csv
+*.xlsx
+
+# =========================
+# Mac / Linux swap
+# =========================
+*.swp
+*.swo
